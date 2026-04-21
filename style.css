@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+}
+
+.app {
+    width: 70%;
+    margin: 20px auto;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(15px);
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+}
+
+#chat {
+    height: 250px;
+    overflow-y: auto;
+    background: rgba(0,0,0,0.2);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.msg {
+    margin: 8px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.user { background: #4caf50; }
+.ai { background: #2196f3; }
+
+.input-box {
+    display: flex;
+    margin-top: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    padding: 10px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 10px;
+    background: orange;
+    cursor: pointer;
+}
+
+#formArea {
+    margin-top: 15px;
+}
+
+canvas {
+    margin-top: 20px;
+    background: white;
+    border-radius: 10px;
+}
